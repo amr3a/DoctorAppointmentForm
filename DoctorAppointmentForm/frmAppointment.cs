@@ -46,8 +46,8 @@ namespace DoctorAppointmentForm
         }
         private async Task SendMessageToTelegram(String message)
         {
-            String token = "9280969386:AAGWuAWs0TSt0N4PVRI5sz9ZYLqhU6l3nN4";
-            String chatID = "7270591112";
+            String token = "Bot - Token API";
+            String chatID = "Chat ID - Bot ";
 
             string url = $"https://api.telegram.org/bot{token}/sendMessage";
 
