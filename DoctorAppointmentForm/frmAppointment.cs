@@ -33,7 +33,7 @@ namespace DoctorAppointmentForm
 
             if (isSuccess)
             {
-                ShowMessageBox("Confirm",
+                ShowMessageBox("Confirmed",
                     "Your Information Was Sent Successfully.",
                     MessageBoxIcon.Information);
             }
@@ -115,7 +115,6 @@ namespace DoctorAppointmentForm
         }
         void LoadDefualtData()
         {
-            txtPatientName.Focus();
             txtPatientName.Select();
             txtNotes.Text = "";
             txtPatientName.Text = "";
@@ -145,15 +144,21 @@ namespace DoctorAppointmentForm
 
         private async void btnBookAppointment_Click(object sender, EventArgs e)
         {
-            try
+            DialogResult result = MessageBox.Show("Are You Sure You Want To Complete This Operation", "Confirmation",
+                MessageBoxButtons.OKCancel, MessageBoxIcon.Warning);
+
+            if (result == DialogResult.OK)
             {
-                await SendMessageToTelegram(GetBookingMessage());
-            }
-            catch
-            {
-                ShowMessageBox("Error", 
-                    "Check Your Internet Connection,\nWe Couldn`t Connect Telegram Server.",
-                    MessageBoxIcon.Error);
+                try
+                {
+                    await SendMessageToTelegram(GetBookingMessage());
+                }
+                catch
+                {
+                    ShowMessageBox("Error",
+                        "Check Your Internet Connection,\nWe Couldn`t Connect Telegram Server.",
+                        MessageBoxIcon.Error);
+                }
             }
         }
         private void ValidatingTextBox(object sender, CancelEventArgs e)
@@ -161,13 +166,13 @@ namespace DoctorAppointmentForm
             TextBox txtBox = (TextBox)sender;
             if (string.IsNullOrEmpty(txtBox.Text))
             {
-                e.Cancel = true;
+              
                 txtBox.Focus();
                 errErorrProvider.SetError(txtBox, "You Should Enter Your " + txtBox.Tag.ToString());
             }
             else
             {
-                e.Cancel = false;
+             
                 errErorrProvider.SetError(txtBox, "");
             }
         }

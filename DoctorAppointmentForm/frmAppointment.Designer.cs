@@ -35,11 +35,15 @@
             this.panel18 = new System.Windows.Forms.Panel();
             this.panel19 = new System.Windows.Forms.Panel();
             this.panel20 = new System.Windows.Forms.Panel();
+            this.txtNotes = new System.Windows.Forms.TextBox();
+            this.panel28 = new System.Windows.Forms.Panel();
             this.panel21 = new System.Windows.Forms.Panel();
             this.lblNotes = new System.Windows.Forms.Label();
             this.panel5 = new System.Windows.Forms.Panel();
             this.panel12 = new System.Windows.Forms.Panel();
             this.panel13 = new System.Windows.Forms.Panel();
+            this.cmbTime = new System.Windows.Forms.ComboBox();
+            this.panel27 = new System.Windows.Forms.Panel();
             this.panel14 = new System.Windows.Forms.Panel();
             this.dtmDate = new System.Windows.Forms.DateTimePicker();
             this.panel15 = new System.Windows.Forms.Panel();
@@ -49,7 +53,10 @@
             this.lblDate = new System.Windows.Forms.Label();
             this.panel9 = new System.Windows.Forms.Panel();
             this.panel10 = new System.Windows.Forms.Panel();
+            this.cmbDoctor = new System.Windows.Forms.ComboBox();
+            this.panel26 = new System.Windows.Forms.Panel();
             this.panel11 = new System.Windows.Forms.Panel();
+            this.cmbSpecialty = new System.Windows.Forms.ComboBox();
             this.panel6 = new System.Windows.Forms.Panel();
             this.panel8 = new System.Windows.Forms.Panel();
             this.lblDoctor = new System.Windows.Forms.Label();
@@ -57,30 +64,23 @@
             this.lblSpecialty = new System.Windows.Forms.Label();
             this.panel2 = new System.Windows.Forms.Panel();
             this.panel3 = new System.Windows.Forms.Panel();
+            this.txtPhoneNumber = new System.Windows.Forms.TextBox();
+            this.panel25 = new System.Windows.Forms.Panel();
             this.panel4 = new System.Windows.Forms.Panel();
             this.label1 = new System.Windows.Forms.Label();
             this.pnlPatientName = new System.Windows.Forms.Panel();
             this.pnlTextBoxName = new System.Windows.Forms.Panel();
+            this.txtPatientName = new System.Windows.Forms.TextBox();
+            this.panel22 = new System.Windows.Forms.Panel();
             this.pnlLabel = new System.Windows.Forms.Panel();
             this.lblPatientName = new System.Windows.Forms.Label();
             this.pnlbottom = new System.Windows.Forms.Panel();
             this.panel24 = new System.Windows.Forms.Panel();
             this.btnBookAppointment = new System.Windows.Forms.Button();
             this.panel23 = new System.Windows.Forms.Panel();
-            this.cmbSpecialty = new System.Windows.Forms.ComboBox();
-            this.errErorrProvider = new System.Windows.Forms.ErrorProvider(this.components);
-            this.panel22 = new System.Windows.Forms.Panel();
-            this.txtPatientName = new System.Windows.Forms.TextBox();
-            this.panel25 = new System.Windows.Forms.Panel();
-            this.txtPhoneNumber = new System.Windows.Forms.TextBox();
-            this.panel26 = new System.Windows.Forms.Panel();
-            this.cmbDoctor = new System.Windows.Forms.ComboBox();
-            this.panel27 = new System.Windows.Forms.Panel();
-            this.cmbTime = new System.Windows.Forms.ComboBox();
-            this.panel28 = new System.Windows.Forms.Panel();
-            this.txtNotes = new System.Windows.Forms.TextBox();
-            this.panel29 = new System.Windows.Forms.Panel();
             this.btnClear = new System.Windows.Forms.Button();
+            this.panel29 = new System.Windows.Forms.Panel();
+            this.errErorrProvider = new System.Windows.Forms.ErrorProvider(this.components);
             this.pnlParent.SuspendLayout();
             this.panel1.SuspendLayout();
             this.panel18.SuspendLayout();
@@ -166,6 +166,23 @@
             this.panel20.Size = new System.Drawing.Size(437, 99);
             this.panel20.TabIndex = 1;
             // 
+            // txtNotes
+            // 
+            this.txtNotes.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.txtNotes.Location = new System.Drawing.Point(7, 3);
+            this.txtNotes.Multiline = true;
+            this.txtNotes.Name = "txtNotes";
+            this.txtNotes.Size = new System.Drawing.Size(408, 94);
+            this.txtNotes.TabIndex = 6;
+            // 
+            // panel28
+            // 
+            this.panel28.Dock = System.Windows.Forms.DockStyle.Right;
+            this.panel28.Location = new System.Drawing.Point(415, 3);
+            this.panel28.Name = "panel28";
+            this.panel28.Size = new System.Drawing.Size(17, 94);
+            this.panel28.TabIndex = 0;
+            // 
             // panel21
             // 
             this.panel21.Controls.Add(this.lblNotes);
@@ -221,6 +238,45 @@
             this.panel13.Padding = new System.Windows.Forms.Padding(10, 3, 4, 0);
             this.panel13.Size = new System.Drawing.Size(253, 34);
             this.panel13.TabIndex = 1;
+            // 
+            // cmbTime
+            // 
+            this.cmbTime.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.cmbTime.FormattingEnabled = true;
+            this.cmbTime.IntegralHeight = false;
+            this.cmbTime.Items.AddRange(new object[] {
+            "08:00 AM",
+            "08:30 AM",
+            "09:00 AM",
+            "09:30 AM",
+            "10:00 AM",
+            "10:30 AM",
+            "11:00 AM",
+            "11:30 AM",
+            "12:00 PM",
+            "12:30 PM",
+            "01:00 PM",
+            "01:30 PM",
+            "02:00 PM",
+            "02:30 PM",
+            "03:00 PM",
+            "03:30 PM",
+            "04:00 PM",
+            "04:30 PM",
+            "05:00 PM",
+            "05:30 PM"});
+            this.cmbTime.Location = new System.Drawing.Point(10, 3);
+            this.cmbTime.Name = "cmbTime";
+            this.cmbTime.Size = new System.Drawing.Size(224, 24);
+            this.cmbTime.TabIndex = 5;
+            // 
+            // panel27
+            // 
+            this.panel27.Dock = System.Windows.Forms.DockStyle.Right;
+            this.panel27.Location = new System.Drawing.Point(234, 3);
+            this.panel27.Name = "panel27";
+            this.panel27.Size = new System.Drawing.Size(15, 31);
+            this.panel27.TabIndex = 0;
             // 
             // panel14
             // 
@@ -323,6 +379,23 @@
             this.panel10.Size = new System.Drawing.Size(253, 34);
             this.panel10.TabIndex = 1;
             // 
+            // cmbDoctor
+            // 
+            this.cmbDoctor.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.cmbDoctor.FormattingEnabled = true;
+            this.cmbDoctor.Location = new System.Drawing.Point(10, 3);
+            this.cmbDoctor.Name = "cmbDoctor";
+            this.cmbDoctor.Size = new System.Drawing.Size(224, 24);
+            this.cmbDoctor.TabIndex = 3;
+            // 
+            // panel26
+            // 
+            this.panel26.Dock = System.Windows.Forms.DockStyle.Right;
+            this.panel26.Location = new System.Drawing.Point(234, 3);
+            this.panel26.Name = "panel26";
+            this.panel26.Size = new System.Drawing.Size(15, 31);
+            this.panel26.TabIndex = 0;
+            // 
             // panel11
             // 
             this.panel11.Controls.Add(this.cmbSpecialty);
@@ -332,6 +405,23 @@
             this.panel11.Padding = new System.Windows.Forms.Padding(10, 3, 4, 0);
             this.panel11.Size = new System.Drawing.Size(181, 34);
             this.panel11.TabIndex = 0;
+            // 
+            // cmbSpecialty
+            // 
+            this.cmbSpecialty.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.cmbSpecialty.FormattingEnabled = true;
+            this.cmbSpecialty.Items.AddRange(new object[] {
+            "Dentistry",
+            "Dermatology",
+            "Internal Medicine",
+            "Pediatrics",
+            "Physiotherapy"});
+            this.cmbSpecialty.Location = new System.Drawing.Point(10, 3);
+            this.cmbSpecialty.Name = "cmbSpecialty";
+            this.cmbSpecialty.Size = new System.Drawing.Size(167, 24);
+            this.cmbSpecialty.TabIndex = 2;
+            this.cmbSpecialty.SelectedIndexChanged += new System.EventHandler(this.cmbSpecialty_SelectedIndexChanged);
+            this.cmbSpecialty.SelectedValueChanged += new System.EventHandler(this.cmbSpecialty_SelectedIndexChanged);
             // 
             // panel6
             // 
@@ -412,6 +502,24 @@
             this.panel3.Size = new System.Drawing.Size(437, 27);
             this.panel3.TabIndex = 1;
             // 
+            // txtPhoneNumber
+            // 
+            this.txtPhoneNumber.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.txtPhoneNumber.Location = new System.Drawing.Point(10, 0);
+            this.txtPhoneNumber.Name = "txtPhoneNumber";
+            this.txtPhoneNumber.Size = new System.Drawing.Size(405, 22);
+            this.txtPhoneNumber.TabIndex = 1;
+            this.txtPhoneNumber.Tag = "Phone Number";
+            this.txtPhoneNumber.Validating += new System.ComponentModel.CancelEventHandler(this.ValidatingTextBox);
+            // 
+            // panel25
+            // 
+            this.panel25.Dock = System.Windows.Forms.DockStyle.Right;
+            this.panel25.Location = new System.Drawing.Point(415, 0);
+            this.panel25.Name = "panel25";
+            this.panel25.Size = new System.Drawing.Size(17, 27);
+            this.panel25.TabIndex = 0;
+            // 
             // panel4
             // 
             this.panel4.Controls.Add(this.label1);
@@ -455,6 +563,24 @@
             this.pnlTextBoxName.Padding = new System.Windows.Forms.Padding(10, 0, 5, 0);
             this.pnlTextBoxName.Size = new System.Drawing.Size(437, 27);
             this.pnlTextBoxName.TabIndex = 1;
+            // 
+            // txtPatientName
+            // 
+            this.txtPatientName.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.txtPatientName.Location = new System.Drawing.Point(10, 0);
+            this.txtPatientName.Name = "txtPatientName";
+            this.txtPatientName.Size = new System.Drawing.Size(405, 22);
+            this.txtPatientName.TabIndex = 0;
+            this.txtPatientName.Tag = "Patient Name";
+            this.txtPatientName.Validating += new System.ComponentModel.CancelEventHandler(this.ValidatingTextBox);
+            // 
+            // panel22
+            // 
+            this.panel22.Dock = System.Windows.Forms.DockStyle.Right;
+            this.panel22.Location = new System.Drawing.Point(415, 0);
+            this.panel22.Name = "panel22";
+            this.panel22.Size = new System.Drawing.Size(17, 27);
+            this.panel22.TabIndex = 0;
             // 
             // pnlLabel
             // 
@@ -523,144 +649,6 @@
             this.panel23.Size = new System.Drawing.Size(158, 66);
             this.panel23.TabIndex = 2;
             // 
-            // cmbSpecialty
-            // 
-            this.cmbSpecialty.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.cmbSpecialty.FormattingEnabled = true;
-            this.cmbSpecialty.Items.AddRange(new object[] {
-            "Dentistry",
-            "Dermatology",
-            "Internal Medicine",
-            "Pediatrics",
-            "Physiotherapy"});
-            this.cmbSpecialty.Location = new System.Drawing.Point(10, 3);
-            this.cmbSpecialty.Name = "cmbSpecialty";
-            this.cmbSpecialty.Size = new System.Drawing.Size(167, 24);
-            this.cmbSpecialty.TabIndex = 2;
-            this.cmbSpecialty.SelectedIndexChanged += new System.EventHandler(this.cmbSpecialty_SelectedIndexChanged);
-            this.cmbSpecialty.SelectedValueChanged += new System.EventHandler(this.cmbSpecialty_SelectedIndexChanged);
-            // 
-            // errErorrProvider
-            // 
-            this.errErorrProvider.ContainerControl = this;
-            // 
-            // panel22
-            // 
-            this.panel22.Dock = System.Windows.Forms.DockStyle.Right;
-            this.panel22.Location = new System.Drawing.Point(415, 0);
-            this.panel22.Name = "panel22";
-            this.panel22.Size = new System.Drawing.Size(17, 27);
-            this.panel22.TabIndex = 0;
-            // 
-            // txtPatientName
-            // 
-            this.txtPatientName.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.txtPatientName.Location = new System.Drawing.Point(10, 0);
-            this.txtPatientName.Name = "txtPatientName";
-            this.txtPatientName.Size = new System.Drawing.Size(405, 22);
-            this.txtPatientName.TabIndex = 0;
-            this.txtPatientName.Tag = "Patient Name";
-            this.txtPatientName.Validating += new System.ComponentModel.CancelEventHandler(this.ValidatingTextBox);
-            // 
-            // panel25
-            // 
-            this.panel25.Dock = System.Windows.Forms.DockStyle.Right;
-            this.panel25.Location = new System.Drawing.Point(415, 0);
-            this.panel25.Name = "panel25";
-            this.panel25.Size = new System.Drawing.Size(17, 27);
-            this.panel25.TabIndex = 0;
-            // 
-            // txtPhoneNumber
-            // 
-            this.txtPhoneNumber.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.txtPhoneNumber.Location = new System.Drawing.Point(10, 0);
-            this.txtPhoneNumber.Name = "txtPhoneNumber";
-            this.txtPhoneNumber.Size = new System.Drawing.Size(405, 22);
-            this.txtPhoneNumber.TabIndex = 1;
-            this.txtPhoneNumber.Tag = "Phone Number";
-            this.txtPhoneNumber.Validating += new System.ComponentModel.CancelEventHandler(this.ValidatingTextBox);
-            // 
-            // panel26
-            // 
-            this.panel26.Dock = System.Windows.Forms.DockStyle.Right;
-            this.panel26.Location = new System.Drawing.Point(234, 3);
-            this.panel26.Name = "panel26";
-            this.panel26.Size = new System.Drawing.Size(15, 31);
-            this.panel26.TabIndex = 0;
-            // 
-            // cmbDoctor
-            // 
-            this.cmbDoctor.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.cmbDoctor.FormattingEnabled = true;
-            this.cmbDoctor.Location = new System.Drawing.Point(10, 3);
-            this.cmbDoctor.Name = "cmbDoctor";
-            this.cmbDoctor.Size = new System.Drawing.Size(224, 24);
-            this.cmbDoctor.TabIndex = 3;
-            // 
-            // panel27
-            // 
-            this.panel27.Dock = System.Windows.Forms.DockStyle.Right;
-            this.panel27.Location = new System.Drawing.Point(234, 3);
-            this.panel27.Name = "panel27";
-            this.panel27.Size = new System.Drawing.Size(15, 31);
-            this.panel27.TabIndex = 0;
-            // 
-            // cmbTime
-            // 
-            this.cmbTime.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.cmbTime.FormattingEnabled = true;
-            this.cmbTime.IntegralHeight = false;
-            this.cmbTime.Items.AddRange(new object[] {
-            "08:00 AM",
-            "08:30 AM",
-            "09:00 AM",
-            "09:30 AM",
-            "10:00 AM",
-            "10:30 AM",
-            "11:00 AM",
-            "11:30 AM",
-            "12:00 PM",
-            "12:30 PM",
-            "01:00 PM",
-            "01:30 PM",
-            "02:00 PM",
-            "02:30 PM",
-            "03:00 PM",
-            "03:30 PM",
-            "04:00 PM",
-            "04:30 PM",
-            "05:00 PM",
-            "05:30 PM"});
-            this.cmbTime.Location = new System.Drawing.Point(10, 3);
-            this.cmbTime.Name = "cmbTime";
-            this.cmbTime.Size = new System.Drawing.Size(224, 24);
-            this.cmbTime.TabIndex = 5;
-            // 
-            // panel28
-            // 
-            this.panel28.Dock = System.Windows.Forms.DockStyle.Right;
-            this.panel28.Location = new System.Drawing.Point(415, 3);
-            this.panel28.Name = "panel28";
-            this.panel28.Size = new System.Drawing.Size(17, 94);
-            this.panel28.TabIndex = 0;
-            // 
-            // txtNotes
-            // 
-            this.txtNotes.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.txtNotes.Location = new System.Drawing.Point(7, 3);
-            this.txtNotes.Multiline = true;
-            this.txtNotes.Name = "txtNotes";
-            this.txtNotes.Size = new System.Drawing.Size(408, 94);
-            this.txtNotes.TabIndex = 6;
-            // 
-            // panel29
-            // 
-            this.panel29.Dock = System.Windows.Forms.DockStyle.Right;
-            this.panel29.Location = new System.Drawing.Point(136, 20);
-            this.panel29.Name = "panel29";
-            this.panel29.Size = new System.Drawing.Size(17, 36);
-            this.panel29.TabIndex = 0;
-            // 
             // btnClear
             // 
             this.btnClear.BackColor = System.Drawing.Color.Lavender;
@@ -674,6 +662,18 @@
             this.btnClear.TabIndex = 8;
             this.btnClear.Text = "Clear";
             this.btnClear.UseVisualStyleBackColor = false;
+            // 
+            // panel29
+            // 
+            this.panel29.Dock = System.Windows.Forms.DockStyle.Right;
+            this.panel29.Location = new System.Drawing.Point(136, 20);
+            this.panel29.Name = "panel29";
+            this.panel29.Size = new System.Drawing.Size(17, 36);
+            this.panel29.TabIndex = 0;
+            // 
+            // errErorrProvider
+            // 
+            this.errErorrProvider.ContainerControl = this;
             // 
             // frmAppointment
             // 
